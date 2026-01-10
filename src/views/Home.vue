@@ -4,7 +4,7 @@
       <router-link to="/">
         <img src="@/assets/wellness.png" alt="Wellness Logo" class="logo" />
       </router-link>
-      <h1>Welcome to Your Wellness Companion</h1>
+      <h1> Welcome to Your Wellness Companion</h1>
       <p>Explore tools and tips to support your mental health journey.</p>
       <router-link to="/breathing" class="cta-button">Start Breathing Exercise</router-link>
     </div>
@@ -17,31 +17,24 @@
   align-items: center;
   justify-content: center;
   height: 100vh;
+  background: linear-gradient(to bottom right, #e0f7fa, #ffffff);
   padding: 2rem;
-  background-image: url('@/assets/dd.gif'); /* Replace with your background image */
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
 }
 
 .content {
   text-align: center;
   max-width: 600px;
-  background-color: rgba(255, 255, 255, 0.85); /* Optional: adds contrast */
-  padding: 2rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   animation: fadeIn 1.2s ease-in-out;
 }
 
 .logo {
-  width: 120px;
+  width: 100px;
   height: auto;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
   transition: transform 0.3s ease;
 }
 .logo:hover {
-  transform: scale(1.08);
+  transform: scale(1.05);
 }
 
 h1 {
